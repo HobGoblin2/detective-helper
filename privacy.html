@@ -122,11 +122,7 @@
       color: var(--muted);
     }
 
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
+    a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
     footer {
@@ -148,78 +144,98 @@
   <header>
     <div class="badge">Chrome Extension</div>
     <h1>Detective Helper — Privacy Policy</h1>
-    <p>Effective date: 24 June 2026</p>
+    <p>Effective date: 25 June 2026</p>
   </header>
 
   <main>
 
     <div class="summary-box">
-      <strong>Short version:</strong> Detective Helper does not collect, transmit, or share any personal data.
-      All data the extension reads or stores stays entirely on your device.
+      <strong>Short version:</strong> Detective Helper does not collect, transmit, or share any user data.
+      Everything the extension stores remains entirely on your local device and is never sent anywhere.
     </div>
 
     <section>
-      <h2>What data the extension accesses</h2>
-      <p>Detective Helper operates exclusively on <strong>gov.eclipse-rp.net</strong> and reads page content
-        on that site solely to populate its toolkit features (Incident Reports, Support Checker,
-        Dossier Generator, and related tools). No data from these pages is sent anywhere outside your browser.</p>
-    </section>
-
-    <section>
-      <h2>What data is stored locally</h2>
-      <p>The extension uses <code>chrome.storage.local</code> and <code>localStorage</code> to save the following
-        on your device only:</p>
+      <h2>1. Data Collection</h2>
+      <p>Detective Helper does not collect any user data. The extension reads content on
+        <strong>gov.eclipse-rp.net</strong> solely to populate its on-screen toolkit features
+        (Incident Reports, Support Checker, Dossier Generator, and Forum Tools). This content
+        is processed locally within your browser and is never transmitted to the developer or
+        any third party.</p>
+      <p>The following information is stored locally on your device using
+        <code>chrome.storage.local</code>:</p>
       <ul>
         <li>Your theme preference (light or dark mode)</li>
-        <li>Temporary session cache to reduce repeated page loads</li>
-        <li>Internal error logs used for debugging, visible only to you in the extension dashboard</li>
+        <li>Temporary session cache to reduce repeated page reads</li>
+        <li>Internal error logs for local debugging purposes, visible only to you</li>
       </ul>
-      <p>This data never leaves your device and is not accessible to the developer or any third party.</p>
+      <p>No personally identifiable information (such as name, email address, or IP address)
+        is collected at any point.</p>
     </section>
 
     <section>
-      <h2>Data we do not collect</h2>
+      <h2>2. Data Use</h2>
+      <p>Locally stored data is used exclusively to provide and improve the extension's features
+        within your browser session:</p>
       <ul>
-        <li>No personal information (name, email, IP address)</li>
-        <li>No usage analytics or telemetry</li>
-        <li>No browsing history outside gov.eclipse-rp.net</li>
-        <li>No data is transmitted to any external server</li>
+        <li>Theme preference is used to render the correct visual style on load</li>
+        <li>Session cache is used to speed up repeated lookups on gov.eclipse-rp.net</li>
+        <li>Error logs are used solely for local debugging and are never transmitted</li>
       </ul>
+      <p>Data is not used for advertising, profiling, analytics, or any purpose beyond the
+        immediate function of the extension.</p>
     </section>
 
     <section>
-      <h2>Permissions used</h2>
-      <p>The extension requests the following Chrome permissions, each used only for its stated purpose:</p>
+      <h2>3. Data Sharing</h2>
+      <p>No user data is shared with any party. The extension makes no outbound network requests
+        to any server operated by the developer or any third party. All processing occurs
+        entirely within your local browser environment.</p>
+    </section>
+
+    <section>
+      <h2>4. Third Parties</h2>
+      <p>Detective Helper does not integrate with, transmit data to, or use any third-party
+        analytics, advertising, tracking, or data-processing services. No third party receives
+        any data as a result of using this extension.</p>
+    </section>
+
+    <section>
+      <h2>5. Permissions</h2>
+      <p>The extension requests the following Chrome permissions, each used only for the
+        stated purpose and for no other reason:</p>
       <ul>
-        <li><strong>storage</strong> — saves preferences and cache locally on your device</li>
-        <li><strong>scripting</strong> — injects toolkit UI into gov.eclipse-rp.net pages</li>
+        <li><strong>storage</strong> — saves preferences and cache locally on your device only</li>
+        <li><strong>scripting</strong> — injects the toolkit UI into gov.eclipse-rp.net pages</li>
         <li><strong>tabs / windows</strong> — opens extension pages (e.g. the dashboard) in new tabs</li>
         <li><strong>clipboardWrite</strong> — copies generated report text to your clipboard on request</li>
-        <li><strong>contextMenus</strong> — adds right-click shortcuts for Dossier and Casefile wrapping</li>
+        <li><strong>contextMenus</strong> — adds right-click shortcuts for Dossier and report tools</li>
       </ul>
     </section>
 
     <section>
-      <h2>Third-party services</h2>
-      <p>Detective Helper does not use any third-party analytics, advertising, or data-sharing services.</p>
+      <h2>6. Data Retention and Deletion</h2>
+      <p>Locally stored data persists until you uninstall the extension or manually clear it
+        via Chrome's extension storage settings. No data exists anywhere other than your
+        own device, so uninstalling the extension removes all associated data entirely.</p>
     </section>
 
     <section>
-      <h2>Changes to this policy</h2>
-      <p>If this policy changes, the effective date above will be updated. Significant changes will also
-        be noted in the Chrome Web Store listing.</p>
+      <h2>7. Changes to This Policy</h2>
+      <p>If this policy changes, the effective date above will be updated. Material changes
+        will also be noted in the Chrome Web Store listing update notes.</p>
     </section>
 
     <section>
-      <h2>Contact</h2>
-      <p>Questions about this policy? Open an issue on the
-        <a href="https://github.com/hobgoblin2" target="_blank" rel="noopener">hobgoblin2 GitHub profile</a>.</p>
+      <h2>8. Contact</h2>
+      <p>Questions about this policy? Open an issue on
+        <a href="https://github.com/HobGoblin2/detective-helper" target="_blank" rel="noopener">
+          github.com/HobGoblin2/detective-helper</a>.</p>
     </section>
 
   </main>
 
   <footer>
-    Detective Helper &nbsp;·&nbsp; hobgoblin2 &nbsp;·&nbsp; No data collected
+    Detective Helper &nbsp;·&nbsp; HobGoblin2 &nbsp;·&nbsp; No data collected, no data shared
   </footer>
 
 </body>
